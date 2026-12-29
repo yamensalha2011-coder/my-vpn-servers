@@ -1,0 +1,10 @@
+[
+  {
+    "country": "United States 🇺🇸",
+    "privateKey": "PLACEHOLDER_PRIVATE_KEY",
+    "address": "10.0.0.2/32",
+    "dns": "1.1.1.1",
+    "publicKey": "PLACEHOLDER_PUBLIC_KEY",
+    "endpoint": "198.51.100.1:51820"
+  }
+]
